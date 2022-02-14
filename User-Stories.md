@@ -2,7 +2,7 @@
 
 - As a logged in user, I want to be able to create new phrases.
   - On the `/projects/new` page:
-     - I can add a title, photo/video, brief description, supplies, and steps on how to make a phrase.
+     - I can add a title, description, under what category the phrase falls in, and video link to make a phrase.
   - When I'm on the `/phrase/:phraseId` page:
      - I want to be able to update/delete if I am the owner of the phrase.
 
