@@ -2,9 +2,9 @@
 
 
 ## 1. Phrases
-- Signed in users can create a phrase
-- All users/non-users can see phrases
-- Owner of a project can edit/update/delete their phrases
+- Signed in users can create a phrase by adding a title, description, what category it falls under, and video link for that phrase.
+- All users/non-users can see phrases.
+- Owner of a project can edit/update/delete their phrases.
 
 
 ## 2. Comments
