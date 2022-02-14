@@ -12,4 +12,4 @@
 - Owner of comment can edit/update/delete comment
 
 ## 3. Search
-- Users can search different phrases by keyword
+- Users can search all or different phrases by keyword
