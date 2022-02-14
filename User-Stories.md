@@ -20,8 +20,7 @@ Acceptance Criteria
 Acceptance Criteria:
 
 **On the page for a specific phrase:**
-- There is a section at the top of the comments letting the user know they can leave a comment.
-- There is a button that will direct the user to the form to leave a comment.
+- There is a textarea section at the bottom of the comments letting the user know they can leave a comment.
 
 **On the comments form page:**
 - The name of the phrase for which a user is leaving the comment is displayed.
