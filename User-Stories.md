@@ -1,9 +1,10 @@
 ## Phrases
-
-- As a logged in user, I want to be able to create new phrases.
+**View Comment**
+- As a user, I want to be a able to view a page specifically for that phrase. (GET)
+- As a logged in user, I want to be able to create new phrases. (POST)
   - On the `/projects/new` page:
      - I can add a title, description, under what category the phrase falls in, and video link to make a phrase.
-  - When I'm on the `/phrase/:phraseId` page:
+  - When I'm on the `/phrase/:phraseId` page:  (UPDATE/DELETE)
      - I want to be able to update/delete if I am the owner of the phrase.
 
 
