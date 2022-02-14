@@ -1,4 +1,4 @@
-## Projects
+## Phrases
 
 - As a logged in user, I want to be able to create new phrases.
   - On the `/projects/new` page:
