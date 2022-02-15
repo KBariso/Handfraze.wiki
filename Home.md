@@ -8,4 +8,4 @@ Handfraze is a loose clone of [Handspeak](https://www.handspeak.com/) where inst
 
 ## [Database Schema](https://github.com/KBariso/Handfraze/wiki/Database-Schema)
 
-## [Wireframes](https://github.com/KBariso/Handfraze/wiki/Wireframes-and-Front-End-Routes)
+## [Wireframes and Front End Routes](https://github.com/KBariso/Handfraze/wiki/Wireframes-and-Front-End-Routes)
