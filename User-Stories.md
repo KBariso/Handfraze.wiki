@@ -5,11 +5,12 @@
 - When I enter invalid data on the sign-up or login form, I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password). 
 
 ### Acceptance Criteria
-- [] Sign up button once clicked will show a form modal that will allow an unregistered user to sign up.
-- [] Sign up errors are thrown if email is not correct format, password to short, or if email is already in use.
-- [] Log in button once clicked will show a form modal that will allow an returning user to log in.
-- [] Log in errors are thrown if user credentials are incorrect.
-- [] Even after errors are thrown, user information will persist except passwords.
+- [ ] Sign up button once clicked will show a form modal that will allow an unregistered user to sign up.
+- [ ] Sign up errors are thrown if email is not correct format, password to short, or if email is already in use.
+- [ ] Log in button once clicked will show a form modal that will allow an returning user to log in.
+- [ ] Log in errors are thrown if user credentials are incorrect.
+- [ ] Even after errors are thrown, user information will persist except passwords.
+- [ ] Sign up and Login button will disappear once user has been logged in
 
 
 
