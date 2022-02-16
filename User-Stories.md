@@ -9,7 +9,6 @@
 - [ ] Sign up errors are thrown if email is not correct format, password to short, or if email is already in use.
 - [ ] Log in button once clicked will show a form modal that will allow an returning user to log in.
 - [ ] Log in errors are thrown if user credentials are incorrect.
-- [ ] Even after errors are thrown, user information will persist except passwords.
 - [ ] Sign up and Login button will disappear once user has been logged in
 
 
