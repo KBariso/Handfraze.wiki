@@ -1,5 +1,5 @@
 ## Phrases
-**View Comment**
+**View Phrase Page**
 - As a user, I want to be a able to view a page specifically for that phrase. (GET)
 - As a logged in user, I want to be able to create new phrases. (POST)
   - On the `/phrase/new` page:
