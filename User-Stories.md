@@ -26,7 +26,7 @@
 - [ ] READ - A page specifically for one phrase when on url `/phrases/id`
 - [ ] CREATE - A form to create a new phrase on url `/phrases/new. Able to input a title, description, and video url.
 - [ ] UPDATE - A button that allows the user of the phrase to edit the title, description, and video url dynamically
-- [ ] DELETE = A button that allows the user of the phrase to delete the entire phrase and will redirect to the homepage
+- [ ] DELETE - A button that allows the user of the phrase to delete the entire phrase and will redirect to the homepage
 
 
 ## Comments
