@@ -1,3 +1,13 @@
+## Users
+- As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+    - I would like to be able to enter my email, username, full name, and preferred password on a clearly laid out form.
+
+- As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+
+- When I enter invalid data on the sign-up or login form:
+   - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password). 
+
+
 ## Phrases
 **View Phrase Page**
 - As a user, I want to be a able to view a page specifically for that phrase. (GET)
