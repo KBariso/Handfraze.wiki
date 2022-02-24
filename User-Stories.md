@@ -42,5 +42,5 @@
 - [ ] DELETE - There is a delete button if the user is the owner of the comment to delete their comment if they wish.
 - [ ] Each comment contains the username of the author and their comment
 
-## Search
+## Search (Future Bonus)
 - Any user, logged in or not, can use the search bar to search for keywords of a phrase that exist on the entire website. The search will return phrases that contain the searched term and display them toward the top of the page.
